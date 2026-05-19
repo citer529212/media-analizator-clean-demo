@@ -1,0 +1,42 @@
+relative_path,file_size,category,included_reason
+corpus_analysis_strict_method.py,38030,python,root runtime dependency for corpus_analyzer_webapp.app
+media_analyzer_referent.py,94239,python,root runtime dependency for corpus_analyzer_webapp.app
+corpus_analyzer_webapp/formula_traces.py,6840,python,required module from corpus_analyzer_webapp
+corpus_analyzer_webapp/app.py,293588,python,required module from corpus_analyzer_webapp
+core/dictionary_diagnostics.py,42400,python,required module from core
+core/agency_origin.py,20074,python,required module from core
+core/stratification.py,18636,python,required module from core
+core/pipeline_orchestrator.py,38731,python,required module from core
+core/__init__.py,67,python,required module from core
+core/context_detail.py,32820,python,required module from core
+core/formula_trace.py,34349,python,required module from core
+core/corpus_diagnostics.py,17468,python,required module from core
+core/performance.py,31159,python,required module from core
+core/salience.py,23554,python,required module from core
+core/referents.py,25254,python,required module from core
+core/calibration.py,30083,python,required module from core
+core/final_exports.py,51692,python,required module from core
+core/cleaning.py,25790,python,required module from core
+ui/mobile_components.py,8731,python,required module from ui
+ui/__init__.py,59,python,required module from ui
+requirements.txt,138,root_file,deploy dependency/config/documentation
+referent_dicts/dictionary_change_log.csv,63,data,optional dictionaries or demo data
+referent_dicts/verified_terms.csv,71,data,optional dictionaries or demo data
+referent_dicts/rejected_terms.csv,72,data,optional dictionaries or demo data
+referent_dicts/candidate_terms.csv,187,data,optional dictionaries or demo data
+referent_dicts/metaphor_candidates.csv,3184,data,optional dictionaries or demo data
+referent_dicts/ideological_frames.csv,58,data,optional dictionaries or demo data
+referent_dicts/salience_patterns.csv,54,data,optional dictionaries or demo data
+referent_dicts/actor_actions.csv,111,data,optional dictionaries or demo data
+referent_dicts/metaphor_markers.csv,3184,data,optional dictionaries or demo data
+referent_dicts/emotional_markers.csv,3438,data,optional dictionaries or demo data
+referent_dicts/ref_keywords.csv,1322,data,optional dictionaries or demo data
+referent_dicts/technical_mention_patterns.csv,56,data,optional dictionaries or demo data
+referent_dicts/evi_lexicon.csv,123,data,optional dictionaries or demo data
+referent_dicts/consequence_markers.csv,91,data,optional dictionaries or demo data
+referent_dicts/lexicon_metadata.json,356,data,optional dictionaries or demo data
+referent_dicts/ideological_markers.csv,3869,data,optional dictionaries or demo data
+app.py,82,launcher,thin streamlit entrypoint
+.gitignore,132,config,avoid committing local artifacts
+.streamlit/config.toml,92,config,streamlit runtime settings
+DEPLOYMENT_NOTES.md,823,docs,deployment instructions

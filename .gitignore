@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.streamlit/secrets.toml
+runs/
+qa_logs/
+archive/
+archive_legacy/
+old_versions/
+*.zip

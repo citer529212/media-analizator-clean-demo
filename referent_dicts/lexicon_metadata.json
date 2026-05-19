@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "description": "Marker dictionaries and rubric rules for referent-focused discourse analysis.",
+  "languages": [
+    "en",
+    "id",
+    "ms",
+    "ru",
+    "mixed"
+  ],
+  "referents": [
+    "China",
+    "USA",
+    "Russia"
+  ],
+  "note": "NLP libraries are preprocessing tools; scientific marker categories come from lexicons."
+}

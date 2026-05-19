@@ -1,0 +1,62 @@
+term,lemma,language,category,semantic_zone,polarity_hint,strength_hint,context_dependent,examples,exclude_patterns,source,verified
+democracy,democracy,,,,,,,,,seed,True
+sovereignty,sovereignty,,,,,,,,,seed,True
+freedom,freedom,,,,,,,,,seed,True
+authoritarianism,authoritarianism,,,,,,,,,seed,True
+communism,communism,,,,,,,,,seed,True
+imperialism,imperialism,,,,,,,,,seed,True
+colonialism,colonialism,,,,,,,,,seed,True
+neocolonialism,neocolonialism,,,,,,,,,seed,True
+multipolarity,multipolarity,,,,,,,,,seed,True
+rules-based order,rules-based order,,,,,,,,,seed,True
+regime,regime,,,,,,,,,seed,True
+dictatorship,dictatorship,,,,,,,,,seed,True
+hegemony,hegemony,,,,,,,,,seed,True
+communist party,communist party,,,,,,,,,seed,True
+liberal order,liberal order,,,,,,,,,seed,True
+authoritarian state,authoritarian state,,,,,,,,,seed,True
+violates international law,violates international law,,,,,,,,,seed,True
+defends sovereignty,defends sovereignty,,,,,,,,,seed,True
+threatens regional stability,threatens regional stability,,,,,,,,,seed,True
+protects national interests,protects national interests,,,,,,,,,seed,True
+демократия,демократия,,,,,,,,,seed,True
+суверенитет,суверенитет,,,,,,,,,seed,True
+свобода,свобода,,,,,,,,,seed,True
+авторитаризм,авторитаризм,,,,,,,,,seed,True
+коммунизм,коммунизм,,,,,,,,,seed,True
+империализм,империализм,,,,,,,,,seed,True
+колониализм,колониализм,,,,,,,,,seed,True
+неоколониализм,неоколониализм,,,,,,,,,seed,True
+многополярность,многополярность,,,,,,,,,seed,True
+"порядок, основанный на правилах","порядок, основанный на правилах",,,,,,,,,seed,True
+режим,режим,,,,,,,,,seed,True
+диктатура,диктатура,,,,,,,,,seed,True
+гегемония,гегемония,,,,,,,,,seed,True
+коммунистическая партия,коммунистическая партия,,,,,,,,,seed,True
+либеральный порядок,либеральный порядок,,,,,,,,,seed,True
+авторитарное государство,авторитарное государство,,,,,,,,,seed,True
+нарушает международное право,нарушает международное право,,,,,,,,,seed,True
+защищает суверенитет,защищает суверенитет,,,,,,,,,seed,True
+угрожает региональной стабильности,угрожает региональной стабильности,,,,,,,,,seed,True
+защищает национальные интересы,защищает национальные интересы,,,,,,,,,seed,True
+demokrasi,demokrasi,,,,,,,,,seed,True
+kedaulatan,kedaulatan,,,,,,,,,seed,True
+kebebasan,kebebasan,,,,,,,,,seed,True
+otoritarianisme,otoritarianisme,,,,,,,,,seed,True
+komunisme,komunisme,,,,,,,,,seed,True
+imperialisme,imperialisme,,,,,,,,,seed,True
+kolonialisme,kolonialisme,,,,,,,,,seed,True
+neokolonialisme,neokolonialisme,,,,,,,,,seed,True
+multipolaritas,multipolaritas,,,,,,,,,seed,True
+aturan berbasis tatanan,aturan berbasis tatanan,,,,,,,,,seed,True
+rezim,rezim,,,,,,,,,seed,True
+kediktatoran,kediktatoran,,,,,,,,,seed,True
+hegemoni,hegemoni,,,,,,,,,seed,True
+partai komunis,partai komunis,,,,,,,,,seed,True
+tatanan liberal,tatanan liberal,,,,,,,,,seed,True
+negara otoriter,negara otoriter,,,,,,,,,seed,True
+melanggar hukum internasional,melanggar hukum internasional,,,,,,,,,seed,True
+membela kedaulatan,membela kedaulatan,,,,,,,,,seed,True
+mengancam stabilitas regional,mengancam stabilitas regional,,,,,,,,,seed,True
+melindungi kepentingan nasional,melindungi kepentingan nasional,,,,,,,,,seed,True
+autoritarian,autoritarian,,,,,,,,,seed,True

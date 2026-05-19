@@ -1,0 +1,25 @@
+check_id,check_name,status,severity,details
+REQ_FILE_app.py,Required file: app.py,pass,info,present
+REQ_FILE_requirements.txt,Required file: requirements.txt,pass,info,present
+REQ_FILE_.streamlit/config.toml,Required file: .streamlit/config.toml,pass,info,present
+REQ_FILE_DEPLOYMENT_NOTES.md,Required file: DEPLOYMENT_NOTES.md,pass,info,present
+REQ_FILE_DEPLOY_MANIFEST.csv,Required file: DEPLOY_MANIFEST.csv,pass,info,present
+REQ_DIR_corpus_analyzer_webapp,Required directory: corpus_analyzer_webapp,pass,info,present
+REQ_DIR_core,Required directory: core,pass,info,present
+REQ_DIR_ui,Required directory: ui,pass,info,present
+FORBIDDEN_PATHS,Forbidden paths,pass,info,none found
+SIZE_TOTAL,Total deploy size,pass,info,0.81 MB
+SIZE_TOP_FILES,Top largest files,pass,info,corpus_analyzer_webapp/app.py (293588); media_analyzer_referent.py (94239); core/final_exports.py (51692); core/dictionary_diagnostics.py (42400); core/pipeline_orchestrator.py (38731)
+PY_COMPILE,In-memory compile all .py,pass,info,compiled 21 files
+IMPORT_APP,Import corpus_analyzer_webapp.app,pass,info,ok
+IMPORT_CORE,Import core modules,pass,info,ok
+IMPORT_APP_SUBPROCESS,Import corpus_analyzer_webapp.app (subprocess),pass,info,ok
+REQ_EMPTY,requirements.txt non-empty,pass,info,8 entries
+REQ_LOCAL_PATH,requirements local/editable paths,pass,info,none
+REQ_DEV_DEPS,possible heavy dev dependencies,pass,info,none detected
+ST_CFG_EXISTS,Streamlit config exists,pass,info,present
+ST_CFG_VALID,Streamlit config basic validity,pass,info,server/headless settings detected
+LAUNCHER_IMPORT,app.py references corpus_analyzer_webapp.app,pass,info,ok
+LAUNCHER_RUNPY,app.py uses runpy launcher pattern,pass,info,ok
+MANIFEST_READ,DEPLOY_MANIFEST.csv readable and non-empty,pass,info,rows=41
+NOTES_READ,DEPLOYMENT_NOTES.md readable and non-empty,pass,info,bytes=823

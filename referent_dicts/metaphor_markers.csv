@@ -1,0 +1,49 @@
+term,lemma,language,metaphor_model,source_domain,target_domain,conventionality,default_strength,context_dependent,examples,exclude_patterns,source,verified
+battle,battle,,war,,,,,True,,,seed,context_dependent
+fight,fight,,war,,,,,True,,,seed,context_dependent
+attack,attack,,war,,,,,True,,,seed,context_dependent
+defense,defense,,war,,,,,True,,,seed,context_dependent
+frontline,frontline,,war,,,,,True,,,seed,context_dependent
+pertempuran,pertempuran,,war,,,,,True,,,seed,context_dependent
+bertarung,bertarung,,war,,,,,True,,,seed,context_dependent
+serangan,serangan,,war,,,,,True,,,seed,context_dependent
+pertahanan,pertahanan,,war,,,,,True,,,seed,context_dependent
+garis depan,garis depan,,war,,,,,True,,,seed,context_dependent
+битва,битва,,war,,,,,True,,,seed,context_dependent
+борьба,борьба,,war,,,,,True,,,seed,context_dependent
+атака,атака,,war,,,,,True,,,seed,context_dependent
+оборона,оборона,,war,,,,,True,,,seed,context_dependent
+фронт,фронт,,war,,,,,True,,,seed,context_dependent
+healthy economy,healthy economy,,organism,,,,,True,,,seed,context_dependent
+sick system,sick system,,organism,,,,,True,,,seed,context_dependent
+recovery,recovery,,organism,,,,,True,,,seed,context_dependent
+virus,virus,,organism,,,,,True,,,seed,context_dependent
+ekonomi sehat,ekonomi sehat,,organism,,,,,True,,,seed,context_dependent
+sistem sakit,sistem sakit,,organism,,,,,True,,,seed,context_dependent
+pemulihan,pemulihan,,organism,,,,,True,,,seed,context_dependent
+восстановление,восстановление,,organism,,,,,True,,,seed,context_dependent
+growth path,growth path,,movement,,,,,True,,,seed,context_dependent
+wave,wave,,movement,,,,,True,,,seed,context_dependent
+flow,flow,,movement,,,,,True,,,seed,context_dependent
+collapse,collapse,,movement,,,,,True,,,seed,context_dependent
+jalur pertumbuhan,jalur pertumbuhan,,movement,,,,,True,,,seed,context_dependent
+gelombang,gelombang,,movement,,,,,True,,,seed,context_dependent
+aliran,aliran,,movement,,,,,True,,,seed,context_dependent
+runtuh,runtuh,,movement,,,,,True,,,seed,context_dependent
+player,player,,game,,,,,True,,,seed,context_dependent
+move,move,,game,,,,,True,,,seed,context_dependent
+strategy,strategy,,game,,,,,True,,,seed,context_dependent
+chessboard,chessboard,,game,,,,,True,,,seed,context_dependent
+pemain,pemain,,game,,,,,True,,,seed,context_dependent
+langkah,langkah,,game,,,,,True,,,seed,context_dependent
+strategi,strategi,,game,,,,,True,,,seed,context_dependent
+papan catur,papan catur,,game,,,,,True,,,seed,context_dependent
+wants,wants,,personification,,,,,True,,,seed,context_dependent
+fears,fears,,personification,,,,,True,,,seed,context_dependent
+pressures,pressures,,personification,,,,,True,,,seed,context_dependent
+ingin,ingin,,personification,,,,,True,,,seed,context_dependent
+takut,takut,,personification,,,,,True,,,seed,context_dependent
+menekan,menekan,,personification,,,,,True,,,seed,context_dependent
+хочет,хочет,,personification,,,,,True,,,seed,context_dependent
+боится,боится,,personification,,,,,True,,,seed,context_dependent
+давит,давит,,personification,,,,,True,,,seed,context_dependent
